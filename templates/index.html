@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <!--<!doctype html>-->
 <!--<html lang="en">-->
 <!--  <head>-->
@@ -256,3 +257,135 @@
 </html>
 
 
+=======
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>MediMood</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        min-height: 100vh;
+        background: url("https://images.unsplash.com/photo-1526256262350-7da7584cf5eb") no-repeat center center/cover;
+        color: white;
+        position: relative;
+        font-family: 'Segoe UI', sans-serif;
+      }
+      body::before {
+        content: "";
+        position: absolute;
+        top: 0; left: 0; right: 0; bottom: 0;
+        background: rgba(0,0,0,0.6);
+        z-index: 0;
+      }
+      .navbar {
+        z-index: 10;
+      }
+      .content {
+        position: relative;
+        z-index: 2;
+        padding-top: 80px;
+      }
+      h1.glow {
+        font-size: 3rem;
+        font-weight: bold;
+        text-align: center;
+        color: #fff;
+        text-shadow: 0 0 10px #00f2ff, 0 0 20px #00f2ff, 0 0 40px #00f2ff;
+        animation: glowPulse 2s infinite alternate;
+      }
+      @keyframes glowPulse {
+        from { text-shadow: 0 0 5px #00f2ff, 0 0 10px #00f2ff; }
+        to   { text-shadow: 0 0 20px #00f2ff, 0 0 40px #00f2ff; }
+      }
+      .card-custom {
+        background: rgba(255,255,255,0.1);
+        backdrop-filter: blur(12px);
+        border-radius: 20px;
+        padding: 30px;
+        margin-top: 30px;
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+      }
+      .card-custom:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 10px 30px rgba(0,255,255,0.4);
+      }
+      .btn-custom {
+        border: none;
+        border-radius: 30px;
+        padding: 12px 20px;
+        font-size: 1.1rem;
+        transition: all 0.3s ease;
+      }
+      .btn-danger {
+        background: linear-gradient(45deg, #ff416c, #ff4b2b);
+      }
+      .btn-primary {
+        background: linear-gradient(45deg, #00f2ff, #0072ff);
+      }
+      .btn-custom:hover {
+        transform: scale(1.05);
+        box-shadow: 0 0 20px rgba(255,255,255,0.6);
+      }
+      label {
+        font-weight: bold;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+      <div class="container-fluid">
+        <a class="navbar-brand fw-bold" href="/">🌙 MediMood</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" 
+                data-bs-target="#navbarNav" aria-controls="navbarNav" 
+                aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="/About">About</a></li>
+            <li class="nav-item"><a class="nav-link" href="/Contact">Contact</a></li>
+            <li class="nav-item"><a class="nav-link" href="/Developer">Developer</a></li>
+            <li class="nav-item"><a class="nav-link" href="/Blog">Blog</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Main Content -->
+    <div class="container content">
+      <h1 class="glow">AI-Powered Health Guidance</h1>
+      <h3 class="text-center">Your Wellness Guide</h3>
+      <p class="text-center">Choose an analysis type below:</p>
+
+      <!-- Symptom-based Analysis -->
+      <div class="card-custom">
+        <h3>🩺 Symptom-based Analysis</h3>
+        <form action="/predict" method="post">
+          <label for="symptoms">Enter Symptoms (comma separated):</label>
+          <input type="text" class="form-control" name="symptoms" placeholder="Example: itching, fever">
+          <button class="btn btn-danger btn-custom mt-3 w-100">Get Recommendations</button>
+        </form>
+      </div>
+
+      <!-- Mood-based Analysis -->
+      <div class="card-custom">
+        <h3>😊 Mood-based Analysis</h3>
+        <form action="/predict_mood" method="post">
+          <label for="mood">Describe Your Mood:</label>
+          <input type="text" class="form-control" name="mood" placeholder="Example: I feel low today">
+          <button class="btn btn-primary btn-custom mt-3 w-100">Get Suggestions</button>
+        </form>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
+>>>>>>> fdb6395 (Initial commit)

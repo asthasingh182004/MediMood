@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 {
   "test_accuracy": 1.0,
   "cv_mean_accuracy": 1.0,
@@ -52,4 +53,60 @@
       "importance": 0.012430785517512881
     }
   ]
+=======
+{
+  "test_accuracy": 1.0,
+  "cv_mean_accuracy": 1.0,
+  "cv_std_accuracy": 0.0,
+  "best_parameters": {
+    "max_depth": 15,
+    "min_samples_split": 2,
+    "n_estimators": 300
+  },
+  "n_features": 153,
+  "n_samples": 4920,
+  "n_diseases": 41,
+  "feature_importance_top10": [
+    {
+      "feature": "symptom_count",
+      "importance": 0.028475757209081416
+    },
+    {
+      "feature": "muscle_pain",
+      "importance": 0.015289988981723688
+    },
+    {
+      "feature": "family_history",
+      "importance": 0.014461695400998252
+    },
+    {
+      "feature": "pain_behind_the_eyes",
+      "importance": 0.013404541779388364
+    },
+    {
+      "feature": "increased_appetite",
+      "importance": 0.013390982009971398
+    },
+    {
+      "feature": "blood_in_sputum",
+      "importance": 0.013177651514319644
+    },
+    {
+      "feature": "rusty_sputum",
+      "importance": 0.013097001648708211
+    },
+    {
+      "feature": "mild_fever",
+      "importance": 0.01281387284265647
+    },
+    {
+      "feature": "continuous_feel_of_urine",
+      "importance": 0.01263082024523676
+    },
+    {
+      "feature": "abnormal_menstruation",
+      "importance": 0.012430785517512881
+    }
+  ]
+>>>>>>> fdb6395 (Initial commit)
 }
